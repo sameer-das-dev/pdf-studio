@@ -27,3 +27,6 @@ Sameer Das
 ---
 
 © 2026 PDF Studio. All rights reserved.
+
+screenshots
+<img width="1864" height="1095" alt="screencapture-file-C-Users-Sameer-Music-antigravity-pdf-dist-index-html-2026-11-28-21_17_35" src="https://github.com/user-attachments/assets/aeeecc76-141b-4a32-9ca4-8a4ca4e5efe5" />
